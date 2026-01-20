@@ -1,6 +1,9 @@
 .container {
   font-family: Arial, sans-serif;
   padding: 20px;
+  width: 75%;
+  position: relative;
+  left: 22rem;
 }
 
 .title {
@@ -9,7 +12,7 @@
 }
 
 .box {
-  border: 2px solid rgb(117, 113, 76);
+  border: 2px solid rgb(117, 82, 76);
   padding: 20px;
   margin-bottom: 30px;
   border-radius: 10px;
@@ -21,9 +24,10 @@ label {
 }
 
 input, textarea {
-  width: 100%;
+  width: 95%;
   padding: 10px;
   margin-top: 5px;
+  border-radius: 5px;
 }
 
 button {
@@ -33,6 +37,7 @@ button {
 
 .search {
   margin-bottom: 20px;
+  width: auto;
 }
 
 .project {
@@ -43,7 +48,7 @@ button {
 }
 
 .img-box {
-  width: 60px;
+  width: 50px;
   height: 60px;
   border: 2px solid rgb(71, 144, 167);
   display: flex;
@@ -53,6 +58,8 @@ button {
   font-weight: bold;
 }
 body {
+  align-content: center;
   background-color: #5bb6aa; /* light gray */
+  width: 80%;
 }
 
